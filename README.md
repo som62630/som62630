@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Om Sharma
 
-### `AI/ML Student • B.Tech CSE • Builder`
+### `Backend Developer • B.Tech CSE Student • Future AI Engineer`
 
 ```text
 ┌─────────────────────────────────────────────────────────────┐
@@ -9,9 +9,9 @@
 │   om@github:~$                                               │
 │                                                             │
 │   B.Tech CSE Student                                         │
-│   AI / Machine Learning Enthusiast                           │
+│   Backend & Web Development Enthusiast                       │
 │   DSA Learner                                                │
-│   Building • Learning • Experimenting                       │
+│   AI / ML — Next Mission 🤖                                 │
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
@@ -20,198 +20,358 @@
 
 ## 🧠 `ABOUT_ME`
 
-I'm a **B.Tech Computer Science student** interested in **Artificial Intelligence, Machine Learning and Software Development**.
+I'm a **B.Tech Computer Science student** passionate about building things with code.
 
-Currently focused on building strong fundamentals, improving my problem-solving skills, and turning what I learn into real projects.
+My main focus is **Web Development**, with a strong interest in **Backend Development**.
+Currently, I'm working on improving my **DSA + Web Development** skills while building real-world projects.
+
+My next major goal is to dive deeper into **Artificial Intelligence and Machine Learning**.
 
 ```text
-🎓 Education      → B.Tech CSE
-🤖 Focus           → AI / ML
-💻 Problem Solving → DSA
-🐍 Main Language   → Python
+🎓 Education       → B.Tech CSE
+💻 Main Focus      → Backend Development
+🌐 Development     → Full-Stack Web Development
+🧩 Problem Solving → DSA
+🐍 Programming     → Python
 ⚙️ Current Language → C
-🌐 Web              → HTML / CSS / JavaScript
-🛠️ Building        → AI + Web Projects
+🤖 Future Focus    → AI / Machine Learning
 ```
 
 ---
 
-## ⚡ `CURRENTLY_LEARNING`
+## ⚡ `CURRENT MISSION`
 
 ```text
-[████████████████░░░░] DSA
-[██████████████░░░░░░] Python
-[████████████░░░░░░░░] Machine Learning
-[██████████░░░░░░░░░░] Web Development
-[████████░░░░░░░░░░░░] AI
+                    CURRENTLY
+                       │
+          ┌────────────┴────────────┐
+          │                         │
+        DSA                    WEB DEVELOPMENT
+          │                         │
+    Problem Solving             Backend
+    Algorithms                  APIs
+    Data Structures             Databases
+          │                         │
+          └────────────┬────────────┘
+                       │
+                       ▼
+                 AI / ML 🤖
+                  NEXT PHASE
 ```
 
-### My current mission
+### Current Focus
 
-> **Learn → Build → Share → Repeat**
+```text
+🔥 DSA
+🔥 Backend Development
+🔥 Web Development
+🔥 Building Projects
+```
 
----
+### Coming Next
 
-## 🧰 `TECH_STACK`
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-
-### Web
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
-
-### Data / AI
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
+```text
+🤖 Artificial Intelligence
+🧠 Machine Learning
+📊 Data Science
+🚀 AI-powered Applications
+```
 
 ---
 
-## 🚀 `PROJECTS`
+# 🛠️ `TECH STACK`
+
+## 💻 Languages
+
+<p align="left">
+
+<a href="https://www.python.org/">
+<img src="https://skillicons.dev/icons?i=python" width="50"/>
+</a>
+
+<a href="https://en.cppreference.com/w/c">
+<img src="https://skillicons.dev/icons?i=c" width="50"/>
+</a>
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+<img src="https://skillicons.dev/icons?i=javascript" width="50"/>
+</a>
+
+</p>
+
+---
+
+## 🌐 Web Development
+
+<p align="left">
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+<img src="https://skillicons.dev/icons?i=html" width="50"/>
+</a>
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+<img src="https://skillicons.dev/icons?i=css" width="50"/>
+</a>
+
+<a href="https://react.dev/">
+<img src="https://skillicons.dev/icons?i=react" width="50"/>
+</a>
+
+</p>
+
+---
+
+## ⚙️ Backend Development
+
+<p align="left">
+
+<a href="https://nodejs.org/">
+<img src="https://skillicons.dev/icons?i=nodejs" width="50"/>
+</a>
+
+<a href="https://expressjs.com/">
+<img src="https://skillicons.dev/icons?i=express" width="50"/>
+</a>
+
+<a href="https://www.npmjs.com/">
+<img src="https://skillicons.dev/icons?i=npm" width="50"/>
+</a>
+
+</p>
+
+```text
+Backend
+│
+├── Node.js
+├── Express.js
+├── REST APIs
+├── Authentication
+├── API Development
+└── Server-side Development
+```
+
+---
+
+## 🗄️ Databases & Backend Services
+
+<p align="left">
+
+<a href="https://www.mongodb.com/">
+<img src="https://skillicons.dev/icons?i=mongodb" width="50"/>
+</a>
+
+<a href="https://supabase.com/">
+<img src="https://skillicons.dev/icons?i=supabase" width="50"/>
+</a>
+
+<a href="https://www.postgresql.org/">
+<img src="https://skillicons.dev/icons?i=postgres" width="50"/>
+</a>
+
+</p>
+
+```text
+Database / Backend Services
+│
+├── MongoDB
+├── Supabase
+└── PostgreSQL
+```
+
+---
+
+## 🔧 Tools & Platforms
+
+<p align="left">
+
+<a href="https://git-scm.com/">
+<img src="https://skillicons.dev/icons?i=git" width="50"/>
+</a>
+
+<a href="https://github.com/">
+<img src="https://skillicons.dev/icons?i=github" width="50"/>
+</a>
+
+<a href="https://code.visualstudio.com/">
+<img src="https://skillicons.dev/icons?i=vscode" width="50"/>
+</a>
+
+<a href="https://vercel.com/">
+<img src="https://skillicons.dev/icons?i=vercel" width="50"/>
+</a>
+
+</p>
+
+---
+
+# 🚀 `PROJECTS`
 
 ### 🍞 Roti Bank
 
-A project focused on connecting food/resources with people who need them.
+A web-based project focused on connecting resources with people who need them.
 
-**Tech:** TypeScript
+**Focus:** Web Development • Backend • Database
 
 ---
 
 ### 🧭 Skill Navigator
 
-A project designed around navigating and improving skills through technology.
+A platform designed to help users navigate and improve their skills.
 
-**Tech:** TypeScript
+**Focus:** Web Development • Backend • APIs
 
 ---
 
-### 🤖 AI Projects — Coming Soon
-
-I'm currently working toward building more projects around:
+### 🤖 More Projects Coming Soon...
 
 ```text
-├── Machine Learning
-├── Generative AI
-├── AI Assistants
-├── Data Analysis
-└── AI-powered Web Applications
+[001] Backend API                 🚧
+[002] Full-Stack Application      🚧
+[003] AI-powered Web App          🔮
+[004] Machine Learning Project    🔮
 ```
 
 ---
 
-## 🔥 `100 DAYS OF CODE`
+# 🔥 `100 DAYS OF CODE`
 
-### My commitment
+### DSA + Web Development
 
 ```text
 DAY 01 / 100
 
-DSA       ███████░░░░░░░░░
-AI / ML   ████░░░░░░░░░░░░
-PROJECTS  ████░░░░░░░░░░░░
+DSA              ███████░░░░░░░░░
+WEB DEVELOPMENT  ████████░░░░░░░░
+BACKEND          ████████░░░░░░░░
+AI / ML          ░░░░░░░░░░░░░░░░
 
-Status → BUILDING 🚀
+STATUS → BUILDING 🚀
 ```
 
-I'm using the challenge to become more **consistent**, not just to collect completed courses.
-
-> **Consistency > Motivation**
+> **The goal isn't to code every day perfectly.
+> The goal is to become consistent.**
 
 ---
 
-## 🎯 `2026 GOALS`
+# 🎯 `ROADMAP`
 
 ```text
-[ ] Become strong in DSA
-[ ] Build 5+ meaningful projects
-[ ] Learn Machine Learning properly
-[ ] Build AI-powered applications
-[ ] Improve Python
-[ ] Participate in hackathons
-[ ] Contribute to Open Source
-[ ] Build a strong GitHub profile
-[ ] Document my learning journey
-```
-
----
-
-## 📊 `GITHUB_STATS`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=som62630&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=som62630&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=som62630&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🐍 `CONTRIBUTION_GRAPH`
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-## 📈 `MY_DEVELOPER_JOURNEY`
-
-```text
-2025
- │
- ├── Started building
- ├── Web Development
- └── Programming fundamentals
-        │
-        ▼
 2026
  │
  ├── DSA
- ├── Python
- ├── AI / ML
- ├── Projects
- └── 100 Days of Code
-        │
-        ▼
-2027+
+ │   ├── Arrays
+ │   ├── Strings
+ │   ├── Sorting
+ │   ├── Searching
+ │   ├── Linked Lists
+ │   ├── Stacks & Queues
+ │   ├── Trees
+ │   └── Graphs
  │
- ├── Advanced ML
+ ├── Web Development
+ │   ├── Frontend
+ │   ├── Node.js
+ │   ├── Express.js
+ │   ├── REST APIs
+ │   └── Databases
+ │
+ ▼
+2027
+ │
+ ├── Artificial Intelligence
+ ├── Machine Learning
  ├── Deep Learning
+ ├── Generative AI
+ └── AI-powered Applications
+ │
+ ▼
+2028+
+ │
+ ├── Advanced AI/ML
  ├── Open Source
- └── Bigger Projects
+ ├── Production Systems
+ └── Building at Scale 🚀
 ```
 
 ---
 
-## 💭 `CURRENT_THOUGHT`
+# 📊 `GITHUB_STATS`
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=som62630&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=som62630&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=som62630&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🐍 `CONTRIBUTION GRAPH`
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"/>
+
+</p>
+
+---
+
+# 💡 `DEVELOPER_MINDSET`
 
 ```text
-I don't want to just learn technology.
+┌──────────────────────────────────────┐
+│                                      │
+│   LEARN                              │
+│     ↓                                │
+│   BUILD                              │
+│     ↓                                │
+│   BREAK                              │
+│     ↓                                │
+│   DEBUG                              │
+│     ↓                                │
+│   IMPROVE                            │
+│     ↓                                │
+│   REPEAT                             │
+│                                      │
+└──────────────────────────────────────┘
+```
 
-I want to BUILD with it.
+> I don't want to just learn technology.
+> I want to **build with it.**
 
-Every repository is one more step.
-Every bug is one more lesson.
-Every project makes me better.
+---
+
+# 📈 `MY JOURNEY`
+
+```text
+C / Programming Fundamentals
+            │
+            ▼
+     Web Development
+            │
+            ▼
+    Backend Development
+            │
+            ▼
+       DSA + Projects
+            │
+            ▼
+     AI / Machine Learning
+            │
+            ▼
+       AI Engineering 🤖
 ```
 
 ---
 
-## 🤝 `LET'S_CONNECT`
+# 🤝 `CONNECT_WITH_ME`
 
 <p align="center">
 
@@ -219,7 +379,7 @@ Every project makes me better.
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<!-- Add your LinkedIn when ready -->
+<!-- Add your LinkedIn -->
 
 <!--
 <a href="YOUR_LINKEDIN_URL">
@@ -233,8 +393,6 @@ Every project makes me better.
 
 <p align="center">
 
-### `BUILD. LEARN. REPEAT. 🚀`
-
-⭐ If you find something useful here, consider giving it a star!
+### `BUILD • LEARN • SHIP • REPEAT 🚀`
 
 </p>
