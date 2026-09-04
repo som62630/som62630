@@ -97,10 +97,12 @@ My next major goal is to dive deeper into **Artificial Intelligence and Machine 
 <img src="https://skillicons.dev/icons?i=javascript" width="50"/>
 </a>
 
-</p>
 <a href="https://isocpp.org/">
 <img src="https://skillicons.dev/icons?i=cpp" width="50"/>
 </a>
+
+</p>
+
 
 ---
 
@@ -120,10 +122,12 @@ My next major goal is to dive deeper into **Artificial Intelligence and Machine 
 <img src="https://skillicons.dev/icons?i=react" width="50"/>
 </a>
 
-</p>
 <a href="https://tailwindcss.com/">
 <img src="https://skillicons.dev/icons?i=tailwind" width="50"/>
 </a>
+
+</p>
+
 
 ---
 
