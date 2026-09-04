@@ -32,8 +32,8 @@ My next major goal is to dive deeper into **Artificial Intelligence and Machine 
 💻 Main Focus      → Backend Development
 🌐 Development     → Full-Stack Web Development
 🧩 Problem Solving → DSA
-🐍 Programming     → Python
-⚙️ Current Language → C
+🐍 Programming     → C++/Python/C
+⚙️ Current Language → C++
 🤖 Future Focus    → AI / Machine Learning
 ```
 
@@ -98,6 +98,9 @@ My next major goal is to dive deeper into **Artificial Intelligence and Machine 
 </a>
 
 </p>
+<a href="https://isocpp.org/">
+<img src="https://skillicons.dev/icons?i=cpp" width="50"/>
+</a>
 
 ---
 
@@ -118,6 +121,9 @@ My next major goal is to dive deeper into **Artificial Intelligence and Machine 
 </a>
 
 </p>
+<a href="https://tailwindcss.com/">
+<img src="https://skillicons.dev/icons?i=tailwind" width="50"/>
+</a>
 
 ---
 
