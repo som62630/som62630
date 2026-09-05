@@ -335,24 +335,6 @@ STATUS → BUILDING 🚀
 
 # 💡 `DEVELOPER_MINDSET`
 
-```text
-┌──────────────────────────────────────┐
-│                                      │
-│   LEARN                              │
-│     ↓                                │
-│   BUILD                              │
-│     ↓                                │
-│   BREAK                              │
-│     ↓                                │
-│   DEBUG                              │
-│     ↓                                │
-│   IMPROVE                            │
-│     ↓                                │
-│   REPEAT                             │
-│                                      │
-└──────────────────────────────────────┘
-```
-
 > I don't want to just learn technology.
 > I want to **build with it.**
 
