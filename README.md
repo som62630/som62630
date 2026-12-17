@@ -9,9 +9,9 @@
 │   om@github:~$                                               │
 │                                                             │
 │   B.Tech CSE Student                                         │
-│   Backend & Web Development Enthusiast                       │
+│   Web Development Enthusiast                       │
 │   DSA Learner                                                │
-│   AI / ML — Next Mission 🤖                                 │
+│   AI / ML                                 │
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
